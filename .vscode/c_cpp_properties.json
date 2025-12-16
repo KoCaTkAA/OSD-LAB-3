@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/user/games/msys64/mingw64/include/wx-3.2",
+                "C:/Users/user/games/msys64/mingw64/lib/wx/include/msw-unicode-3.2"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "__WXMSW__",
+                "WXUSINGDLL"
+            ],
+            "compilerPath": "C:/Users/user/games/msys64/mingw64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "cppbuild",
+      "label": "Сборка GraphApp (wxWidgets)",
+      "command": "C:/Users/user/games/msys64/mingw64/bin/g++.exe",
+      "args": [
+        "-g",
+        "${workspaceFolder}/GuiApp.cpp",
+        "-o", "${workspaceFolder}/GraphApp.exe",
+        "-I", "C:/Users/user/games/msys64/mingw64/include/wx-3.2",
+        "-I", "C:/Users/user/games/msys64/mingw64/lib/wx/include/msw-unicode-3.2",
+        "-D__WXMSW__", "-DWXUSINGDLL",
+        "-mwindows",
+        "C:/Users/user/games/msys64/mingw64/lib/libwx_mswu_core-3.2.dll.a",
+        "C:/Users/user/games/msys64/mingw64/lib/libwx_baseu-3.2.dll.a",
+        "C:/Users/user/games/msys64/mingw64/lib/libwxpng-3.2.a",
+        "C:/Users/user/games/msys64/mingw64/lib/libwxjpeg-3.2.a",
+        "C:/Users/user/games/msys64/mingw64/lib/libwxzlib-3.2.a",
+        "C:/Users/user/games/msys64/mingw64/lib/libwxregexu-3.2.a",
+        "C:/Users/user/games/msys64/mingw64/lib/libwxexpat-3.2.a",
+        "-lkernel32", "-luser32", "-lgdi32", "-lwinspool", "-lcomdlg32",
+        "-ladvapi32", "-lshell32", "-lole32", "-loleaut32", "-luuid",
+        "-lcomctl32", "-lwsock32", "-lwinmm", "-lshlwapi"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "C:/Users/user/games/msys64/mingw64/bin;${env:PATH}"
+        }
+      },
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
